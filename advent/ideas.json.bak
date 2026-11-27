@@ -1,0 +1,626 @@
+[
+ {
+  "hu": {
+   "t": "Mimetikus vágy",
+   "h": "Ritkán akarunk valamit magunktól. Azt akarjuk, amit mások is.",
+   "i": "René Girard francia gondolkodó szerint a vágyaink nem belőlünk születnek: azoktól tanuljuk el őket, akiket csodálunk. Meglátunk valakit, aki akar valamit, és hirtelen az a valami értékesnek tűnik. Ezért terjednek a divatok, ezért lesz egy játék érdekes, amikor a testvérünk a kezébe veszi, és ezért nő a rivalizálás azok között, akik ugyanazt akarják.",
+   "e": "Két gyerek előtt játékhegy áll. Az egyik felkap egy sima fakanalat, és egyszerre mindkettő azt akarja.",
+   "d": "Mielőtt ma akarsz valamit, kérdezd meg magadtól: akarnám akkor is, ha senki más nem akarná?",
+   "g": "René Girard: „Deceit, Desire and the Novel”"
+  },
+  "en": {
+   "t": "Mimetic desire",
+   "h": "We rarely want things on our own. We want what others want.",
+   "i": "The French thinker René Girard argued that desires are not born inside us; we copy them from people we admire. We see someone wanting something, and suddenly it looks valuable. That is why trends spread, why a toy only becomes interesting when a sibling picks it up, and why rivalry grows between people who want the same thing.",
+   "e": "Two kids have a whole pile of toys. One grabs a plain wooden spoon, and suddenly both of them want it.",
+   "d": "Before you want something today, ask: would I still want it if nobody else did?",
+   "g": "René Girard, ‘Deceit, Desire and the Novel’"
+  },
+  "de": {
+   "t": "Mimetisches Begehren",
+   "h": "Wir wollen selten etwas aus uns selbst heraus. Wir wollen, was andere wollen.",
+   "i": "Der französische Denker René Girard meinte, unsere Wünsche entstehen nicht in uns, wir kopieren sie von Menschen, die wir bewundern. Wir sehen, wie jemand etwas will, und plötzlich wirkt es wertvoll. Deshalb verbreiten sich Trends, deshalb wird ein Spielzeug erst interessant, wenn das Geschwister es in die Hand nimmt, und deshalb wächst Rivalität zwischen Menschen, die dasselbe wollen.",
+   "e": "Zwei Kinder haben einen ganzen Berg Spielzeug. Eines greift einen einfachen Holzlöffel, und plötzlich wollen ihn beide.",
+   "d": "Bevor du heute etwas willst, frag dich: Würde ich es auch wollen, wenn es sonst niemand wollte?",
+   "g": "René Girard, «Figuren des Begehrens» (Original: «Mensonge romantique et vérité romanesque»)"
+  }
+ },
+ {
+  "hu": {
+   "t": "Chesterton kerítése",
+   "h": "Mielőtt lebontasz egy kerítést, tudd meg, miért építették.",
+   "i": "G. K. Chesterton leírt egy reformert, aki egy út közepén kerítést talál, és azt mondja, nem látja értelmét. A bölcsebb válasz: menj, derítsd ki, miért van ott, és csak utána bonthatod le. A régi szabályok és szokások gyakran olyan problémát oldanak meg, amelyet éppen azért nem veszünk észre, mert meg van oldva.",
+   "e": "A családban érvényes az „asztalnál nincs telefon” szabály. Mielőtt eltörlitek, kérdezd meg, ki hozta, és mit oldott meg vele.",
+   "d": "Válassz egy szabályt vagy szokást, amitől meg akarsz szabadulni, és előbb derítsd ki, honnan ered.",
+   "g": "G. K. Chesterton: „The Thing” (1929)"
+  },
+  "en": {
+   "t": "Chesterton’s fence",
+   "h": "Before you tear down a fence, find out why it was built.",
+   "i": "G. K. Chesterton described a reformer who finds a fence across a road and says he sees no use for it. The wiser answer: go and find out why it is there, and only then may you remove it. Old rules and habits often solve a problem you no longer notice precisely because it is solved.",
+   "e": "A family has a ‘no phones at dinner’ rule. Before dropping it, ask who started it and what problem it fixed.",
+   "d": "Pick one rule or habit you want to get rid of and find out where it came from first.",
+   "g": "G. K. Chesterton, ‘The Thing’ (1929)"
+  },
+  "de": {
+   "t": "Chestertons Zaun",
+   "h": "Bevor du einen Zaun einreisst, finde heraus, warum er gebaut wurde.",
+   "i": "G. K. Chesterton beschrieb einen Reformer, der quer über einer Strasse einen Zaun findet und sagt, er sehe keinen Sinn darin. Die klügere Antwort: Geh und finde heraus, warum er da ist, erst dann darfst du ihn entfernen. Alte Regeln und Gewohnheiten lösen oft ein Problem, das wir nur deshalb nicht mehr bemerken, weil es gelöst ist.",
+   "e": "In der Familie gilt «kein Handy am Tisch». Bevor ihr die Regel streicht, frag, wer sie eingeführt hat und welches Problem sie löste.",
+   "d": "Such dir eine Regel oder Gewohnheit aus, die du loswerden willst, und finde zuerst heraus, woher sie kommt.",
+   "g": "G. K. Chesterton, «The Thing» (1929)"
+  }
+ },
+ {
+  "hu": {
+   "t": "Másodlagos gondolkodás",
+   "h": "Ne állj meg a „mi történik ezután?” kérdésnél. Kérdezd azt is: „és aztán?”",
+   "i": "Az elsődleges gondolkodás egy döntés azonnali eredményét nézi. A másodlagos gondolkodás még egy-két lépéssel tovább követi a következményeket. Sok rossz döntés az első lépésnél nagyszerűnek tűnik, a harmadiknál viszont szörnyű.",
+   "e": "Az egész adventi csokit az első napon megenni ma remek. Aztán jön 23 csoki nélküli nap, közte egy hasfájás.",
+   "d": "A következő döntésed előtt kérdezd meg háromszor egymás után: „és aztán?”",
+   "g": "Howard Marks „The Most Important Thing” című könyve „másodlagos szintű gondolkodásnak” nevezi"
+  },
+  "en": {
+   "t": "Second-order thinking",
+   "h": "Don’t stop at ‘what happens next?’ Ask ‘and then what?’",
+   "i": "First-order thinking looks at the immediate result of a choice. Second-order thinking follows the chain a step or two further. Many bad decisions feel great at step one and terrible at step three.",
+   "e": "Eating all the Advent chocolate on day one is wonderful today. Then there are 23 days with none, and a stomach ache in between.",
+   "d": "Before your next decision, ask ‘and then what?’ three times in a row.",
+   "g": "Howard Marks calls this ‘second-level thinking’ in ‘The Most Important Thing’"
+  },
+  "de": {
+   "t": "Denken zweiter Ordnung",
+   "h": "Bleib nicht bei «Was passiert als Nächstes?» stehen. Frag auch: «Und dann?»",
+   "i": "Denken erster Ordnung schaut auf das unmittelbare Ergebnis einer Entscheidung. Denken zweiter Ordnung verfolgt die Kette ein oder zwei Schritte weiter. Viele schlechte Entscheidungen fühlen sich im ersten Schritt grossartig an und im dritten furchtbar.",
+   "e": "Die ganze Adventsschokolade am ersten Tag zu essen ist heute herrlich. Danach folgen 23 Tage ohne, und dazwischen Bauchweh.",
+   "d": "Frag dich vor deiner nächsten Entscheidung dreimal hintereinander: «Und dann?»",
+   "g": "Howard Marks nennt es «Second-Level Thinking» in «The Most Important Thing»"
+  }
+ },
+ {
+  "hu": {
+   "t": "Hanlon borotvája",
+   "h": "Ne feltételezz rosszindulatot ott, ahol a figyelmetlenség is magyarázat.",
+   "i": "A mondás úgy szól: ne tulajdoníts rosszindulatnak olyat, amit a feledékenység, a stressz vagy a figyelmetlenség is megmagyaráz. A legtöbb ember a saját életével van elfoglalva, nem ellened szövetkezik. A rossz szándék feltételezése gyorsan megmérgezi a kapcsolatokat, és többnyire téves.",
+   "e": "Egy barátod két napig nem válaszol az üzenetedre. Valószínűleg elolvasta, megzavarták, és elfelejtette.",
+   "d": "Legközelebb, ha valaki bosszant, találj ki három ártatlan magyarázatot arra, amit tett.",
+   "g": "Robert J. Hanlonról nevezték el, aki a „Murphy’s Law Book Two” (1980) kötetbe küldte be"
+  },
+  "en": {
+   "t": "Hanlon’s razor",
+   "h": "Don’t assume ill will when carelessness explains it.",
+   "i": "The saying goes: never attribute to malice what can be adequately explained by stupidity, or more kindly, by forgetfulness, stress and oversight. Most people are busy with their own lives, not busy plotting against you. Assuming bad intent poisons relationships fast and is usually wrong.",
+   "e": "A friend doesn’t answer your message for two days. Most likely they read it, got interrupted, and forgot.",
+   "d": "Next time someone annoys you, invent three harmless explanations for what they did.",
+   "g": "Named after Robert J. Hanlon, who sent it to ‘Murphy’s Law Book Two’ (1980)"
+  },
+  "de": {
+   "t": "Hanlons Rasiermesser",
+   "h": "Unterstell keine böse Absicht, wo Unachtsamkeit es erklärt.",
+   "i": "Der Spruch lautet: Schreibe nichts der Bosheit zu, was sich durch Dummheit erklären lässt, oder freundlicher, durch Vergesslichkeit, Stress und Unachtsamkeit. Die meisten Menschen sind mit ihrem eigenen Leben beschäftigt, nicht damit, gegen dich zu planen. Böse Absichten zu unterstellen vergiftet Beziehungen schnell und ist meistens falsch.",
+   "e": "Ein Freund antwortet zwei Tage nicht auf deine Nachricht. Wahrscheinlich hat er sie gelesen, wurde unterbrochen und hat es vergessen.",
+   "d": "Wenn dich das nächste Mal jemand ärgert, erfinde drei harmlose Erklärungen für sein Verhalten.",
+   "g": "Benannt nach Robert J. Hanlon, der es für «Murphy’s Law Book Two» (1980) einsandte"
+  }
+ },
+ {
+  "hu": {
+   "t": "Hozzáértési kör",
+   "h": "Tudd, hol ér véget a valódi tudásod.",
+   "i": "Warren Buffett befektető használja ezt a kifejezést: mindenkinek van egy területe, amit valóban ért. A kör méreténél fontosabb, hogy pontosan tudd, hol van a széle. A baj ott kezdődik, amikor magabiztosan ítélkezünk a körön kívül.",
+   "e": "A lelátóról sokat meg tudsz állapítani egy focimeccsről. Az autó motorháztetője alatt talán már kevésbé vagy biztos, és ez rendben van.",
+   "d": "Írj le három témát, amit tényleg ismersz, és egyet, amelyhez csak úgy érzed, hogy értesz.",
+   "g": "Warren Buffett levelei a Berkshire Hathaway részvényeseihez"
+  },
+  "en": {
+   "t": "Circle of competence",
+   "h": "Know where your real knowledge ends.",
+   "i": "Investor Warren Buffett uses this phrase: everyone has an area they truly understand, and the size of the circle matters less than knowing exactly where its edge is. Trouble starts when we judge confidently just outside it.",
+   "e": "You can tell a lot about a football match from the stands. Under the hood of a car you may be much less sure, and that’s fine.",
+   "d": "List three topics you really know, and one where you only feel like you do.",
+   "g": "Warren Buffett’s letters to Berkshire Hathaway shareholders"
+  },
+  "de": {
+   "t": "Kompetenzkreis",
+   "h": "Wisse, wo dein echtes Wissen endet.",
+   "i": "Der Investor Warren Buffett nutzt diesen Begriff: Jeder hat ein Gebiet, das er wirklich versteht. Wichtiger als die Grösse des Kreises ist, genau zu wissen, wo sein Rand liegt. Probleme beginnen, wenn wir knapp ausserhalb davon selbstsicher urteilen.",
+   "e": "Von der Tribüne aus kannst du viel über ein Fussballspiel sagen. Unter der Motorhaube eines Autos bist du vielleicht weniger sicher, und das ist in Ordnung.",
+   "d": "Schreib drei Themen auf, die du wirklich kennst, und eines, bei dem du dich nur so fühlst.",
+   "g": "Warren Buffetts Briefe an die Aktionäre von Berkshire Hathaway"
+  }
+ },
+ {
+  "hu": {
+   "t": "Inverzió",
+   "h": "Egy probléma megoldásához gondold végig, hogyan lehetne előidézni.",
+   "i": "Carl Jacobi matematikus szerint „fordíts meg mindent”, Charlie Munger pedig híressé tette ezt a gondolatot. Ahelyett, hogy azt kérdeznéd, hogyan lehetsz boldog vagy sikeres, kérdezd meg, mitől lennél nyomorult vagy bukna meg minden, és kerüld el azokat. A butaság elkerülése gyakran könnyebb, mint a zsenialitás keresése.",
+   "e": "A „hogyan legyen remek napom?” helyett kérdezd: „mi tenné tönkre?” Egy óra görgetés iskola előtt valószínűleg.",
+   "d": "Válassz egy célt, és írj le három módot, hogyan biztosan elbuknál vele. Aztán ne tedd azokat.",
+   "g": "Charlie Munger előadásai, „Poor Charlie’s Almanack”"
+  },
+  "en": {
+   "t": "Inversion",
+   "h": "To solve a problem, think about how to cause it.",
+   "i": "The mathematician Carl Jacobi advised ‘invert, always invert’, and Charlie Munger made it famous. Instead of asking how to be happy or successful, ask what would make you miserable or fail, and then avoid those things. Avoiding stupidity is often easier than seeking brilliance.",
+   "e": "Instead of ‘how do I have a great day?’ ask ‘what would ruin it?’ Scrolling for an hour before school probably would.",
+   "d": "Pick a goal and write three ways to guarantee you fail at it. Then don’t do those.",
+   "g": "Charlie Munger’s talks, collected in ‘Poor Charlie’s Almanack’"
+  },
+  "de": {
+   "t": "Umkehrung",
+   "h": "Um ein Problem zu lösen, überlege, wie man es verursachen würde.",
+   "i": "Der Mathematiker Carl Jacobi riet: «Man muss immer umkehren», und Charlie Munger machte den Gedanken berühmt. Statt zu fragen, wie du glücklich oder erfolgreich wirst, frag, was dich unglücklich machen oder scheitern lassen würde, und vermeide es. Dummheit zu vermeiden ist oft leichter, als Genialität zu suchen.",
+   "e": "Statt «Wie habe ich einen tollen Tag?» frag «Was würde ihn ruinieren?» Eine Stunde Scrollen vor der Schule vermutlich.",
+   "d": "Wähle ein Ziel und schreib drei Wege auf, wie du garantiert scheiterst. Dann tu sie nicht.",
+   "g": "Charlie Mungers Reden, gesammelt in «Poor Charlie’s Almanack»"
+  }
+ },
+ {
+  "hu": {
+   "t": "Túlélési torzítás",
+   "h": "A győztesekből tanulunk, és elfelejtjük azokat, akiket nem látunk.",
+   "i": "A második világháborúban Abraham Wald statisztikust megkérdezték, hol erősítsék meg a bombázók páncélzatát. A katonák a visszatért gépek lyukait nézték. Wald azt mondta: oda tegyetek páncélt, ahol nincs lyuk, mert az ott eltalált gépek nem értek haza. Hajlamosak vagyunk azt tanulmányozni, ami túlélte, és nem látjuk, ami csendben eltűnt.",
+   "e": "A milliárdossá lett iskolaelhagyók mindenhol ott vannak. A sok ismeretlen, akinek nem sikerült, láthatatlan.",
+   "d": "Ha sikertörténetet hallasz, kérdezd meg: ki próbálta ugyanezt, és ki bukott el?",
+   "g": "Jordan Ellenberg: „How Not to Be Wrong” elmeséli Wald történetét"
+  },
+  "en": {
+   "t": "Survivorship bias",
+   "h": "We learn from the winners and forget the ones we don’t see.",
+   "i": "In World War II the statistician Abraham Wald was asked where to add armour to bombers. The military looked at holes in returning planes. Wald said to armour the places with no holes, because planes hit there never made it back. We tend to study what survived and miss what silently disappeared.",
+   "e": "Famous dropouts who became billionaires are everywhere. The many dropouts you never heard of are invisible.",
+   "d": "When you hear a success story, ask: who tried the same thing and failed?",
+   "g": "Jordan Ellenberg, ‘How Not to Be Wrong’, tells the Wald story"
+  },
+  "de": {
+   "t": "Survivorship Bias",
+   "h": "Wir lernen von den Gewinnern und vergessen die, die wir nicht sehen.",
+   "i": "Im Zweiten Weltkrieg wurde der Statistiker Abraham Wald gefragt, wo man Bomber zusätzlich panzern solle. Das Militär schaute auf die Einschusslöcher der zurückgekehrten Flugzeuge. Wald sagte: Panzert die Stellen ohne Löcher, denn dort getroffene Flugzeuge kamen nie zurück. Wir studieren gern, was überlebt hat, und übersehen, was still verschwunden ist.",
+   "e": "Berühmte Studienabbrecher, die Milliardäre wurden, sieht man überall. Die vielen unbekannten, denen es nicht gelang, sind unsichtbar.",
+   "d": "Wenn du eine Erfolgsgeschichte hörst, frag: Wer hat dasselbe versucht und ist gescheitert?",
+   "g": "Jordan Ellenberg, «How Not to Be Wrong», erzählt die Wald-Geschichte"
+  }
+ },
+ {
+  "hu": {
+   "t": "Hedonikus alkalmazkodás",
+   "h": "A jó dolgokhoz gyorsabban hozzászokunk, mint gondolnánk.",
+   "i": "A pszichológusok észrevették, hogy a boldogságunk jó és rossz események után is visszatér egy alapszintre. Egy új eszköz heteken át izgalmas, aztán csak egy eszköz. Ezért ritkán hoz tartós boldogságot a következő frissítés hajszolása, a változatosság és a hála viszont újra feltöltheti az örömet.",
+   "e": "Emlékszel, mennyire vártad a mostani telefonodat? Ma már csak a telefonod.",
+   "d": "Írj le három dolgot, amire egykor vágytál, és ma természetesnek veszel.",
+   "g": "Brickman és Campbell: „Hedonic relativism and planning the good society” (1971)"
+  },
+  "en": {
+   "t": "Hedonic adaptation",
+   "h": "We get used to good things faster than we expect.",
+   "i": "Psychologists noticed that happiness tends to drift back to a baseline after both good and bad events. A new gadget feels thrilling for a few weeks, then it is just a gadget. This is why chasing the next upgrade rarely delivers lasting happiness, while variety and gratitude can reset the thrill.",
+   "e": "Remember how excited you were for your current phone? Now it is just the phone.",
+   "d": "Write down three things you once wished for and now take for granted.",
+   "g": "Brickman and Campbell, ‘Hedonic relativism and planning the good society’ (1971)"
+  },
+  "de": {
+   "t": "Hedonistische Anpassung",
+   "h": "An Gutes gewöhnen wir uns schneller, als wir erwarten.",
+   "i": "Psychologen stellten fest, dass unser Glücksempfinden nach guten wie schlechten Ereignissen auf ein Grundniveau zurückkehrt. Ein neues Gerät begeistert ein paar Wochen, dann ist es nur noch ein Gerät. Deshalb bringt die Jagd nach dem nächsten Upgrade selten dauerhaftes Glück, während Abwechslung und Dankbarkeit die Freude erneuern können.",
+   "e": "Erinnerst du dich, wie sehr du dich auf dein jetziges Handy gefreut hast? Heute ist es einfach dein Handy.",
+   "d": "Schreib drei Dinge auf, die du dir einmal gewünscht hast und heute für selbstverständlich hältst.",
+   "g": "Brickman und Campbell, «Hedonic relativism and planning the good society» (1971)"
+  }
+ },
+ {
+  "hu": {
+   "t": "Lehetőségköltség",
+   "h": "Valaminek az igazi ára az, amiről lemondasz érte.",
+   "i": "Minden igen egy nem valami másra. A pénzt, de főleg az időt csak egyszer lehet elkölteni. Egy döntés költsége nem csak az, amit fizetsz, hanem a legjobb alternatíva is, amelyet nem választottál.",
+   "e": "Három óra játék szombaton azt a délutánt viszi el, amit a barátaiddal tölthettél volna, bár senki nem számlázott semmit.",
+   "d": "Válassz ma egy tevékenységet, és nevezd meg, mibe kerül neked.",
+   "g": "Henry Hazlitt: „Economics in One Lesson”"
+  },
+  "en": {
+   "t": "Opportunity cost",
+   "h": "The true price of something is what you give up to get it.",
+   "i": "Every yes is a no to something else. Money, but above all time, can only be spent once. The cost of a choice is not just what you pay but the best alternative you did not choose.",
+   "e": "Three hours of gaming on Saturday cost you the afternoon with friends, even though no one charged you anything.",
+   "d": "Choose one activity today and name what it is costing you.",
+   "g": "Henry Hazlitt, ‘Economics in One Lesson’"
+  },
+  "de": {
+   "t": "Opportunitätskosten",
+   "h": "Der wahre Preis einer Sache ist das, worauf du dafür verzichtest.",
+   "i": "Jedes Ja ist ein Nein zu etwas anderem. Geld, vor allem aber Zeit, kann man nur einmal ausgeben. Die Kosten einer Entscheidung sind nicht nur das, was du bezahlst, sondern auch die beste Alternative, die du nicht gewählt hast.",
+   "e": "Drei Stunden Gamen am Samstag kosten dich den Nachmittag mit Freunden, obwohl dir niemand etwas berechnet hat.",
+   "d": "Wähle heute eine Aktivität und benenne, was sie dich kostet.",
+   "g": "Henry Hazlitt, «Economics in One Lesson»"
+  }
+ },
+ {
+  "hu": {
+   "t": "Elsüllyedt költség tévedése",
+   "h": "A korábbi befektetés nem ok a folytatásra.",
+   "i": "Utáljuk, ha elvész, amibe már beletettünk: pénz, idő, erőfeszítés. Ezek a költségek viszont úgyis elmentek. Az egyetlen hasznos kérdés az, mi a legjobb innentől. A kutatások szerint emberek és szervezetek is kitartanak rossz döntések mellett pusztán azért, mert belekezdtek.",
+   "e": "Megvetted a mozijegyet, a film unalmas, és mégis maradsz. Így a pénzt is elvesztetted, és az estét is.",
+   "d": "Kérdezd meg valamiről, amit most csinálsz: ha ma kezdeném, belefognék?",
+   "g": "Arkes és Blumer: „The Psychology of Sunk Cost” (1985)"
+  },
+  "en": {
+   "t": "Sunk cost fallacy",
+   "h": "Past investment is not a reason to continue.",
+   "i": "We hate wasting what we have already put in: money, time, effort. But those costs are gone either way. The only useful question is what is best from here on. Researchers have shown that people and even organisations keep going with bad choices just because they started.",
+   "e": "You paid for the cinema ticket, the film is boring, and you stay anyway. Now you have lost the money and the evening.",
+   "d": "Ask of something you are doing: if I were starting today, would I begin this?",
+   "g": "Arkes and Blumer, ‘The Psychology of Sunk Cost’ (1985)"
+  },
+  "de": {
+   "t": "Sunk-Cost-Trugschluss",
+   "h": "Frühere Investitionen sind kein Grund weiterzumachen.",
+   "i": "Wir hassen es, wenn verloren geht, was wir schon hineingesteckt haben: Geld, Zeit, Mühe. Diese Kosten sind aber so oder so weg. Die einzig nützliche Frage ist, was ab jetzt am besten ist. Studien zeigen, dass Menschen und sogar Organisationen an schlechten Entscheidungen festhalten, nur weil sie damit angefangen haben.",
+   "e": "Du hast das Kinoticket bezahlt, der Film ist langweilig, und du bleibst trotzdem. Jetzt hast du Geld und Abend verloren.",
+   "d": "Frag dich bei etwas, das du gerade tust: Würde ich heute damit anfangen?",
+   "g": "Arkes und Blumer, «The Psychology of Sunk Cost» (1985)"
+  }
+ },
+ {
+  "hu": {
+   "t": "Horgonyzás",
+   "h": "Az első szám, amit hallunk, csendben alakítja minden későbbi becslésünket.",
+   "i": "Kahneman és Tversky megmutatta, hogy egy önkényes kezdőszám a becsléseinket maga felé húzza, még akkor is, ha tudjuk, hogy véletlen. A boltok és az alkuszok szándékosan élnek ezzel: mutass egy magas első árat, és minden utána jövő kedvezőnek tűnik.",
+   "e": "Egy kabát „volt 200, most 120” olcsónak tűnik, pedig nem tudod, megér-e 120-at.",
+   "d": "Mielőtt ránézel egy árra, döntsd el, mennyit ér neked a dolog.",
+   "g": "Tversky és Kahneman: „Judgment under Uncertainty” (1974)"
+  },
+  "en": {
+   "t": "Anchoring",
+   "h": "The first number we hear quietly shapes every guess after it.",
+   "i": "Kahneman and Tversky showed that an arbitrary starting number pulls our estimates toward it, even when we know it is random. Shops and negotiators use this on purpose: show a high first price, and everything after feels like a bargain.",
+   "e": "A jacket ‘was 200, now 120’ feels cheap, though you never knew whether it was worth 120.",
+   "d": "Before you look at a price, decide what the thing is worth to you.",
+   "g": "Tversky and Kahneman, ‘Judgment under Uncertainty’ (1974)"
+  },
+  "de": {
+   "t": "Ankereffekt",
+   "h": "Die erste Zahl, die wir hören, prägt leise jede spätere Schätzung.",
+   "i": "Kahneman und Tversky zeigten, dass eine willkürliche Startzahl unsere Schätzungen zu sich zieht, selbst wenn wir wissen, dass sie zufällig ist. Geschäfte und Verhandler nutzen das absichtlich: Zeig zuerst einen hohen Preis, und alles danach wirkt günstig.",
+   "e": "Eine Jacke «war 200, jetzt 120» wirkt billig, obwohl du nicht weisst, ob sie 120 wert ist.",
+   "d": "Bevor du auf einen Preis schaust, entscheide, was dir die Sache wert ist.",
+   "g": "Tversky und Kahneman, «Judgment under Uncertainty» (1974)"
+  }
+ },
+ {
+  "hu": {
+   "t": "Reflektorfény-hatás",
+   "h": "Mások sokkal kevésbé figyelnek ránk, mint gondoljuk.",
+   "i": "Úgy érezzük, mintha reflektor követne minket, így minden kínos pillanatot mindenki látni vél. Kísérletben a kínos pólót viselő diákok úgy gondolták, a terem fele észreveszi. A valóságban nagyjából negyede vette észre. A többiek a saját magukkal vannak elfoglalva.",
+   "e": "Azt hiszed, mindenki látta, hogy megbotlottál. A legtöbben a saját telefonjukat nézték.",
+   "d": "Vegyél fel ma két különböző zoknit, és nézd meg, észreveszi-e valaki.",
+   "g": "Gilovich, Medvec és Savitsky (2000), a reflektorfény-hatásról szóló tanulmány"
+  },
+  "en": {
+   "t": "Spotlight effect",
+   "h": "Other people notice us far less than we think.",
+   "i": "We feel as if a spotlight follows us, so every awkward moment seems seen by everyone. In experiments, students wearing an embarrassing T-shirt guessed that about half of the room noticed it. In reality it was around a quarter. Others are busy worrying about themselves.",
+   "e": "You think everyone saw your stumble. Most were looking at their own phone.",
+   "d": "Wear odd socks today and see if anyone notices.",
+   "g": "Gilovich, Medvec and Savitsky (2000), a study on the spotlight effect"
+  },
+  "de": {
+   "t": "Scheinwerfer-Effekt",
+   "h": "Andere beachten uns viel weniger, als wir denken.",
+   "i": "Wir fühlen uns, als folge uns ein Scheinwerfer, deshalb scheint jeder peinliche Moment von allen gesehen. In Experimenten schätzten Studierende mit einem peinlichen T-Shirt, dass etwa die Hälfte des Raums es bemerkt. In Wirklichkeit war es ungefähr ein Viertel. Die anderen sind mit sich selbst beschäftigt.",
+   "e": "Du glaubst, alle hätten dein Stolpern gesehen. Die meisten schauten auf ihr eigenes Handy.",
+   "d": "Zieh heute zwei verschiedene Socken an und schau, ob es jemand bemerkt.",
+   "g": "Gilovich, Medvec und Savitsky (2000), Studie zum Scheinwerfer-Effekt"
+  }
+ },
+ {
+  "hu": {
+   "t": "Parkinson törvénye",
+   "h": "A munka kitölti a rendelkezésére álló időt.",
+   "i": "C. Northcote Parkinson 1955-ben viccnek szánta a bürokráciáról, aztán kiderült, hogy igaz. Ha egy hetet adsz magadnak egy feladatra, valahogy egy hétig fog tartani. Egy rövidebb határidő arra kényszerít, hogy arra figyelj, ami tényleg számít.",
+   "e": "A jövő péntekre esedékes projekt egész héten tart. Ugyanez holnapra egy este alatt megvan.",
+   "d": "Adj egy feladatra a tervezett idő felét, és nézd meg, mi marad ki.",
+   "g": "C. Northcote Parkinson: esszé a The Economistban (1955)"
+  },
+  "en": {
+   "t": "Parkinson’s law",
+   "h": "Work expands to fill the time we give it.",
+   "i": "C. Northcote Parkinson wrote this in 1955 as a joke about bureaucracy, and it turned out to ring true. If you give yourself a week for a task, it will somehow take a week. A shorter deadline forces you to focus on what really matters.",
+   "e": "A project due next Friday takes all week. The same one due tomorrow gets done in an evening.",
+   "d": "Give one task half the time you planned, and see what is left out.",
+   "g": "C. Northcote Parkinson, essay in The Economist (1955)"
+  },
+  "de": {
+   "t": "Parkinsonsches Gesetz",
+   "h": "Arbeit dehnt sich aus, um die verfügbare Zeit zu füllen.",
+   "i": "C. Northcote Parkinson schrieb das 1955 als Scherz über die Bürokratie, und es stellte sich als wahr heraus. Wenn du dir für eine Aufgabe eine Woche gibst, dauert sie irgendwie eine Woche. Eine kürzere Frist zwingt dich, dich auf das wirklich Wichtige zu konzentrieren.",
+   "e": "Ein Projekt, das nächsten Freitag fällig ist, dauert die ganze Woche. Dasselbe bis morgen ist an einem Abend erledigt.",
+   "d": "Gib einer Aufgabe die Hälfte der geplanten Zeit und schau, was wegfällt.",
+   "g": "C. Northcote Parkinson, Essay im Economist (1955)"
+  }
+ },
+ {
+  "hu": {
+   "t": "Goodhart törvénye",
+   "h": "Amint egy mérőszám célponttá válik, nem lesz jó mérőszám.",
+   "i": "Azért mérünk dolgokat, hogy megértsük őket, de amint egy szám lesz a cél, az emberek a számot optimalizálják a dolog helyett. A mérőszámot kijátsszák, és elveszti a jelentését.",
+   "e": "Ha az a célod, hogy idén 50 könyvet olvass, könnyen vékony könyveket kezdesz választani a jók élvezete helyett.",
+   "d": "Gondolj egy számra, amit hajszolsz (jegyek, lépések, lájkok), és kérdezd meg, mit akart mérni.",
+   "g": "Charles Goodhart közgazdász (1975), a közismert megfogalmazás Marilyn Strathern nevéhez fűződik"
+  },
+  "en": {
+   "t": "Goodhart’s law",
+   "h": "When a measure becomes a target, it stops being a good measure.",
+   "i": "We measure things to understand them, but once a number becomes the goal, people optimise the number instead of the thing. The measure gets gamed and loses its meaning.",
+   "e": "Set a goal of ‘50 books this year’ and you may start picking thin books instead of enjoying good ones.",
+   "d": "Think of a number you chase (grades, steps, likes) and ask what it was meant to measure.",
+   "g": "Economist Charles Goodhart (1975); the popular wording comes from Marilyn Strathern"
+  },
+  "de": {
+   "t": "Goodharts Gesetz",
+   "h": "Wenn eine Messgrösse zum Ziel wird, taugt sie nicht mehr als Messgrösse.",
+   "i": "Wir messen Dinge, um sie zu verstehen, doch sobald eine Zahl das Ziel ist, optimieren Menschen die Zahl statt der Sache. Die Messgrösse wird ausgetrickst und verliert ihre Bedeutung.",
+   "e": "Wer sich «50 Bücher dieses Jahr» vornimmt, wählt womöglich dünne Bücher statt gute zu geniessen.",
+   "d": "Denk an eine Zahl, der du hinterherjagst (Noten, Schritte, Likes), und frag, was sie eigentlich messen sollte.",
+   "g": "Ökonom Charles Goodhart (1975); die bekannte Formulierung stammt von Marilyn Strathern"
+  }
+ },
+ {
+  "hu": {
+   "t": "A 80/20 szabály",
+   "h": "Néhány ok adja az eredmények nagy részét.",
+   "i": "Vilfredo Pareto közgazdász észrevette, hogy Olaszországban a földek nagyjából 80%-a az emberek kb. 20%-ának a kezében volt. Ez a féloldalas minta gyakran visszatér: néhány vevő hozza a bevétel nagy részét, néhány feladat adja a haladást. Ez ökölszabály, nem természeti törvény, de segít eldönteni, mire figyelj.",
+   "e": "A képernyőidő nagy része valószínűleg két-három appra megy.",
+   "d": "Keresd meg a mai feladataid 20%-át, ami a legtöbbet számít, és azokkal kezdd.",
+   "g": "Richard Koch: „The 80/20 Principle”"
+  },
+  "en": {
+   "t": "The 80/20 rule",
+   "h": "A few causes produce most of the results.",
+   "i": "The economist Vilfredo Pareto noticed that roughly 80% of the land in Italy was owned by about 20% of the people. The same lopsided pattern shows up often: a few customers bring most income, a few tasks create most progress. It is a rule of thumb, not a law of nature, but useful for deciding where to focus.",
+   "e": "Most of your screen time probably goes to two or three apps.",
+   "d": "Find the 20% of your tasks today that matter most and do those first.",
+   "g": "Richard Koch, ‘The 80/20 Principle’"
+  },
+  "de": {
+   "t": "Die 80/20-Regel",
+   "h": "Wenige Ursachen bringen die meisten Ergebnisse.",
+   "i": "Der Ökonom Vilfredo Pareto bemerkte, dass in Italien etwa 80 % des Landes rund 20 % der Menschen gehörten. Dieses schiefe Muster taucht oft auf: Wenige Kunden bringen den Grossteil des Umsatzes, wenige Aufgaben den Grossteil des Fortschritts. Es ist eine Faustregel, kein Naturgesetz, hilft aber bei der Entscheidung, worauf man sich konzentriert.",
+   "e": "Der grösste Teil deiner Bildschirmzeit geht vermutlich an zwei, drei Apps.",
+   "d": "Finde heute die 20 % deiner Aufgaben, die am meisten zählen, und fang damit an.",
+   "g": "Richard Koch, «The 80/20 Principle»"
+  }
+ },
+ {
+  "hu": {
+   "t": "A térkép nem a terep",
+   "h": "Minden modell leegyszerűsítés. Soha ne tévesszd össze a valósággal.",
+   "i": "Alfred Korzybski szerint a térkép egy terepet ábrázol, de nem maga a terep. A térképek kihagynak dolgokat. A címkék, jegyek, statisztikák és tervek mind térképek. Hasznosak, amíg nem kezdünk jobban hinni bennük, mint annak, ami előttünk van.",
+   "e": "A GPS szerint az út járható. Odaérsz, és a híd le van zárva. Az iskolai jegy a tanulás térképe, nem maga a tanulás.",
+   "d": "Vedd észre ma egy pillanatot, amikor egy címke vagy szám eltér a valóságtól.",
+   "g": "Alfred Korzybski: „Science and Sanity” (1933)"
+  },
+  "en": {
+   "t": "The map is not the territory",
+   "h": "Every model is a simplification. Never confuse it with reality.",
+   "i": "Alfred Korzybski said that a map represents a territory but is not the territory. Maps leave things out. Labels, grades, statistics and plans are all maps. They are useful, until we start trusting them over what is in front of us.",
+   "e": "A GPS says the road is open. You arrive and the bridge is closed. A school grade is a map of learning, not learning itself.",
+   "d": "Notice one moment today where a label or a number differs from reality.",
+   "g": "Alfred Korzybski, ‘Science and Sanity’ (1933)"
+  },
+  "de": {
+   "t": "Die Landkarte ist nicht das Gebiet",
+   "h": "Jedes Modell ist eine Vereinfachung. Verwechsle es nie mit der Wirklichkeit.",
+   "i": "Alfred Korzybski sagte, eine Karte stellt ein Gebiet dar, ist aber nicht das Gebiet. Karten lassen Dinge weg. Etiketten, Noten, Statistiken und Pläne sind alle Karten. Sie sind nützlich, bis wir ihnen mehr trauen als dem, was vor uns liegt.",
+   "e": "Das Navi sagt, die Strasse sei frei. Du kommst an, und die Brücke ist gesperrt. Eine Schulnote ist eine Karte des Lernens, nicht das Lernen selbst.",
+   "d": "Achte heute auf einen Moment, in dem ein Etikett oder eine Zahl von der Wirklichkeit abweicht.",
+   "g": "Alfred Korzybski, «Science and Sanity» (1933)"
+  }
+ },
+ {
+  "hu": {
+   "t": "A Lindy-hatás",
+   "h": "Minél tovább túlélt valami, annál tovább fog valószínűleg élni.",
+   "i": "Azoknál a dolgoknál, amelyek nem öregszenek, mint az élőlények, például könyvek, ötletek és hagyományok, minden túlélt év az erő bizonyítéka. A név a New York-i Lindy étteremtől ered, ahol komikusok gyűltek, Nassim Taleb tette népszerűvé. Ez nem azt jelenti, hogy a régi mindig jobb, de jó eszköz annak megítélésére, mi marad fenn.",
+   "e": "Platónt 2400 éve olvassák, és valószínűleg évszázadokig olvasni fogják. A múlt havi felkapott appot valószínűleg nem.",
+   "d": "Mielőtt valami újat bevezetsz, kérdezd meg, milyen idős az, amit leváltana.",
+   "g": "Nassim Nicholas Taleb: „Antifragile”"
+  },
+  "en": {
+   "t": "The Lindy effect",
+   "h": "The longer something has survived, the longer it will probably last.",
+   "i": "For things that do not age like living creatures, such as books, ideas and traditions, every year survived is evidence of strength. The name comes from the Lindy deli in New York, where comedians gathered, and Nassim Taleb popularised it. It does not mean old is always better, but it is a handy way to judge what is likely to endure.",
+   "e": "Plato has been read for 2,400 years and will probably be read for centuries. Last month’s trending app probably won’t.",
+   "d": "Before adopting something new, ask how old the thing it replaces is.",
+   "g": "Nassim Nicholas Taleb, ‘Antifragile’"
+  },
+  "de": {
+   "t": "Der Lindy-Effekt",
+   "h": "Je länger etwas überlebt hat, desto länger wird es wahrscheinlich bestehen.",
+   "i": "Bei Dingen, die nicht wie Lebewesen altern, etwa Bücher, Ideen und Traditionen, ist jedes überstandene Jahr ein Beleg für Stärke. Der Name kommt vom Lindy-Deli in New York, wo sich Komiker trafen, Nassim Taleb machte ihn bekannt. Das heisst nicht, dass alt immer besser ist, aber es ist ein praktisches Mittel, um einzuschätzen, was Bestand hat.",
+   "e": "Platon wird seit 2400 Jahren gelesen und wohl noch Jahrhunderte. Die App, die letzten Monat im Trend war, vermutlich nicht.",
+   "d": "Bevor du etwas Neues übernimmst, frag, wie alt das ist, was es ersetzt.",
+   "g": "Nassim Nicholas Taleb, «Antifragile»"
+  }
+ },
+ {
+  "hu": {
+   "t": "Előzetes boncolás (pre-mortem)",
+   "h": "Képzeld el, hogy már megbukott, aztán magyarázd meg, miért.",
+   "i": "Gary Klein pszichológus azt javasolta, hogy egy projekt indulása előtt a csapat képzelje el, hogy teljesen megbukott, és írják le, miért. Ez felszabadítja az embereket, hogy kimondják a kételyeket, amelyeket másként magukban tartanának, és a problémák akkor derülnek ki, amikor még olcsó kijavítani őket.",
+   "e": "Szülinapi bulit tervezel? Képzeld el, hogy kudarc lett: esett az eső, elfelejtették a tortát, senki nem találta a címet.",
+   "d": "A következő terved előtt írd le: „Azért bukott meg, mert…”, és fejezd be a mondatot ötször.",
+   "g": "Gary Klein: „Performing a Project Premortem”, Harvard Business Review (2007)"
+  },
+  "en": {
+   "t": "The pre-mortem",
+   "h": "Imagine it has already failed, then explain why.",
+   "i": "Psychologist Gary Klein suggested that before starting a project, a team should imagine it has completely failed and write down why. This frees people to voice doubts they would otherwise keep quiet, and surfaces problems while they are still cheap to fix.",
+   "e": "Planning a birthday party? Imagine it flopped: it rained, the cake was forgotten, nobody could find the address.",
+   "d": "Before your next plan, write ‘It failed because…’ and finish the sentence five times.",
+   "g": "Gary Klein, ‘Performing a Project Premortem’, Harvard Business Review (2007)"
+  },
+  "de": {
+   "t": "Die Pre-Mortem",
+   "h": "Stell dir vor, es ist schon gescheitert, und erkläre, warum.",
+   "i": "Der Psychologe Gary Klein schlug vor, dass ein Team vor einem Projektstart annimmt, es sei komplett gescheitert, und aufschreibt, warum. Das befreit Menschen, Zweifel auszusprechen, die sie sonst für sich behalten würden, und Probleme zeigen sich, solange sie noch billig zu beheben sind.",
+   "e": "Du planst eine Geburtstagsparty? Stell dir vor, sie war ein Reinfall: Es regnete, der Kuchen wurde vergessen, niemand fand die Adresse.",
+   "d": "Schreib vor deinem nächsten Plan: «Es ist gescheitert, weil …» und vervollständige den Satz fünfmal.",
+   "g": "Gary Klein, «Performing a Project Premortem», Harvard Business Review (2007)"
+  }
+ },
+ {
+  "hu": {
+   "t": "Kamatos kamat",
+   "h": "Az apró, ismétlődő dolgok sokkal nagyobbra nőnek, mint látszik.",
+   "i": "Ha egy évig minden nap 1%-ot javulsz, nem 365%-kal leszel jobb, hanem nagyjából 38-szor, mert a nyereségek egymásra épülnek. Fordítva is igaz: a kis napi csúszások összeadódnak. Ez egyszerűsített kép, mert a valódi fejlődés sosem ilyen egyenletes, de a tanulság valódi: a következetesség többet ér az intenzitásnál.",
+   "e": "Napi két perc gyakorlás semminek tűnik. Egy év múlva több mint 12 óra.",
+   "d": "Válassz egy apró, két perces szokást, és kezdd el ma.",
+   "g": "James Clear: „Atomic Habits”"
+  },
+  "en": {
+   "t": "Compounding",
+   "h": "Small things repeated grow much bigger than they look.",
+   "i": "Getting 1% better every day for a year does not make you 365% better; it makes you roughly 38 times better, because gains build on gains. The reverse is also true: small daily slips add up. It is a simplified picture, since real progress is never so smooth, but the lesson is real: consistency beats intensity.",
+   "e": "Two minutes of practice a day looks like nothing. After a year it is more than 12 hours.",
+   "d": "Pick one tiny habit that takes two minutes and start it today.",
+   "g": "James Clear, ‘Atomic Habits’"
+  },
+  "de": {
+   "t": "Zinseszins",
+   "h": "Kleine, wiederholte Dinge wachsen viel stärker, als sie aussehen.",
+   "i": "Wenn du ein Jahr lang jeden Tag 1 % besser wirst, bist du nicht 365 % besser, sondern ungefähr 38-mal, weil Gewinne auf Gewinnen aufbauen. Umgekehrt gilt es auch: Kleine tägliche Ausrutscher summieren sich. Das ist ein vereinfachtes Bild, echter Fortschritt verläuft nie so glatt, aber die Lehre stimmt: Regelmässigkeit schlägt Intensität.",
+   "e": "Zwei Minuten Üben pro Tag wirken nach nichts. Nach einem Jahr sind es über 12 Stunden.",
+   "d": "Wähle eine winzige Gewohnheit von zwei Minuten und fang heute an.",
+   "g": "James Clear, «Atomic Habits»"
+  }
+ },
+ {
+  "hu": {
+   "t": "Negativitási torzítás",
+   "h": "A rossz pillanatok jobban megragadnak, mint a jók.",
+   "i": "Az agyunk úgy fejlődött, hogy a veszélyeket vegye észre, így egy sértés felülmúlhat tíz bókot. A kutatók így foglalták össze: a rossz erősebb a jónál. Ennek tudata nem szünteti meg, de segít időt adni a jó pillanatoknak, hogy elraktározódjanak.",
+   "e": "Kilenc kedves megjegyzés a rajzodra és egy durva. Melyikre emlékszel ma este?",
+   "d": "Ma este írj le három jó dolgot a mai napról, és maradj mindegyiknél húsz másodpercig.",
+   "g": "Baumeister és mások: „Bad is stronger than good” (2001)"
+  },
+  "en": {
+   "t": "Negativity bias",
+   "h": "Bad moments stick harder than good ones.",
+   "i": "Our brains evolved to notice threats, so one insult can outweigh ten compliments. Researchers summed it up as ‘bad is stronger than good’. Knowing this does not remove it, but it helps you give good moments the time they need to register.",
+   "e": "Nine friendly comments on your drawing and one rude one. Which one do you remember tonight?",
+   "d": "Tonight, write down three good things from today and stay with each for twenty seconds.",
+   "g": "Baumeister et al., ‘Bad is stronger than good’ (2001)"
+  },
+  "de": {
+   "t": "Negativitätsverzerrung",
+   "h": "Schlechte Momente haften stärker als gute.",
+   "i": "Unser Gehirn hat sich entwickelt, um Gefahren zu bemerken, deshalb kann eine Beleidigung zehn Komplimente aufwiegen. Forschende fassten es zusammen: Schlechtes ist stärker als Gutes. Das Wissen darum beseitigt es nicht, hilft aber, guten Momenten die Zeit zu geben, die sie brauchen, um anzukommen.",
+   "e": "Neun freundliche Kommentare zu deiner Zeichnung und ein unfreundlicher. An welchen erinnerst du dich heute Abend?",
+   "d": "Schreib heute Abend drei gute Dinge des Tages auf und bleib bei jedem zwanzig Sekunden.",
+   "g": "Baumeister et al., «Bad is stronger than good» (2001)"
+  }
+ },
+ {
+  "hu": {
+   "t": "Viszonosság",
+   "h": "Mély késztetést érzünk arra, hogy visszaadjuk, amit kaptunk.",
+   "i": "Szinte minden kultúrában egy szívesség azt az érzést kelti, hogy tartozunk valamivel. Robert Cialdini megmutatta, hogyan használják ezt a marketingesek ingyenes mintákkal és kis ajándékokkal. De ugyanez az erő kedvesen is használható: a nagylelkűség hajlamos nagylelkűségi láncot elindítani.",
+   "e": "Egy barátod megosztja veled a nasiját. Legközelebb gondolkodás nélkül te osztod meg a tiédet.",
+   "d": "Tegyél ma egy apró, váratlan szívességet valakinek, feltétel nélkül.",
+   "g": "Robert Cialdini: „Influence: The Psychology of Persuasion”"
+  },
+  "en": {
+   "t": "Reciprocity",
+   "h": "We feel a deep urge to return what we receive.",
+   "i": "Across almost all cultures, a favour creates a feeling of owing something back. Robert Cialdini showed how marketers use it with free samples and small gifts. But the same force can be used kindly: generosity tends to start a chain of generosity.",
+   "e": "A friend shares their snack with you. Next time, without thinking, you share yours.",
+   "d": "Do one small unexpected favour for someone today, no strings attached.",
+   "g": "Robert Cialdini, ‘Influence: The Psychology of Persuasion’"
+  },
+  "de": {
+   "t": "Reziprozität",
+   "h": "Wir spüren einen tiefen Drang, zurückzugeben, was wir bekommen.",
+   "i": "In fast allen Kulturen erzeugt ein Gefallen das Gefühl, etwas zu schulden. Robert Cialdini zeigte, wie Marketer das mit Gratisproben und kleinen Geschenken nutzen. Dieselbe Kraft lässt sich aber auch freundlich nutzen: Grosszügigkeit löst tendenziell eine Kette von Grosszügigkeit aus.",
+   "e": "Ein Freund teilt seinen Snack mit dir. Beim nächsten Mal teilst du deinen, ohne nachzudenken.",
+   "d": "Tu heute jemandem einen kleinen, unerwarteten Gefallen, ohne Bedingungen.",
+   "g": "Robert Cialdini, «Die Psychologie des Überzeugens» (Original: «Influence»)"
+  }
+ },
+ {
+  "hu": {
+   "t": "Alapvető attribúciós hiba",
+   "h": "Másokat az alapján ítélünk meg, kik ők, magunkat pedig a helyzetünk alapján.",
+   "i": "Ha valaki más késik, lustának vagy hanyagnak gondoljuk. Ha mi késünk, a vonat, a forgalom, a nap tehet róla. Lee Ross pszichológus nevezte meg ezt a hajlamot: mások viselkedését a jellemükkel, a sajátunkat a körülményekkel magyarázzuk.",
+   "e": "Az az osztálytárs, aki elfelejtette a leckét, „szervezetlen”. Ha te felejted el, őrült hetet kaptál.",
+   "d": "Legközelebb, amikor megítélsz valakit, kérdezd meg: milyen helyzetben lehet?",
+   "g": "Lee Ross: „The intuitive psychologist and his shortcomings” (1977)"
+  },
+  "en": {
+   "t": "Fundamental attribution error",
+   "h": "We judge others by who they are, and ourselves by our situation.",
+   "i": "When someone else is late, we think they are lazy or careless. When we are late, it was the train, the traffic, the day. The psychologist Lee Ross named this tendency to explain other people’s behaviour by character and our own by circumstances.",
+   "e": "The classmate who forgot homework is ‘disorganised’. When you forget it, you had a crazy week.",
+   "d": "Next time you judge someone, ask: what situation could they be in?",
+   "g": "Lee Ross, ‘The intuitive psychologist and his shortcomings’ (1977)"
+  },
+  "de": {
+   "t": "Fundamentaler Attributionsfehler",
+   "h": "Andere beurteilen wir nach ihrem Charakter, uns selbst nach der Situation.",
+   "i": "Wenn jemand anders zu spät kommt, halten wir ihn für faul oder nachlässig. Wenn wir zu spät kommen, war es der Zug, der Verkehr, der Tag. Der Psychologe Lee Ross benannte diese Neigung, das Verhalten anderer mit Charakter und das eigene mit Umständen zu erklären.",
+   "e": "Die Mitschülerin, die die Hausaufgaben vergessen hat, ist «unorganisiert». Wenn du sie vergisst, hattest du eine verrückte Woche.",
+   "d": "Wenn du das nächste Mal jemanden beurteilst, frag: In welcher Situation könnte er stecken?",
+   "g": "Lee Ross, «The intuitive psychologist and his shortcomings» (1977)"
+  }
+ },
+ {
+  "hu": {
+   "t": "Acélember-érvelés (steelmanning)",
+   "h": "A másik oldal legjobb változata ellen érvelj, ne a leggyengébb ellen.",
+   "i": "A szalmabáb a másik nézetének gyenge változata, amit könnyű ledönteni. Az acélember ennek az ellenkezője: úgy fogalmazod meg az álláspontját, hogy ő azt mondja: „igen, pontosan ez”. Csak utána válaszolsz. Lehet, hogy továbbra sem értesz egyet, de már tudod, mivel nem értesz egyet.",
+   "e": "A „csak fent akarsz maradni éjszaka” helyett próbáld: „úgy érzed, elég nagy vagy ahhoz, hogy magad döntsd el, mikor fekszel le, ugye?”",
+   "d": "A következő vitában mondd: „tehát te azt mondod… jól értettem?”, mielőtt válaszolsz.",
+   "g": "Daniel Dennett: „Intuition Pumps and Other Tools for Thinking”"
+  },
+  "en": {
+   "t": "Steelmanning",
+   "h": "Argue against the best version of the other side, not the weakest.",
+   "i": "A strawman is a weak version of an opponent’s view that is easy to knock down. A steelman is the opposite: you restate their position so well that they say ‘yes, that’s exactly it’. Only then do you respond. You may still disagree, but now you really know what you disagree with.",
+   "e": "Instead of ‘you just want to stay up late’, try ‘you feel old enough to decide your own bedtime, right?’",
+   "d": "In the next disagreement, say ‘so you’re saying… did I get it right?’ before replying.",
+   "g": "Daniel Dennett, ‘Intuition Pumps and Other Tools for Thinking’"
+  },
+  "de": {
+   "t": "Steelmanning",
+   "h": "Argumentiere gegen die beste Version der Gegenseite, nicht gegen die schwächste.",
+   "i": "Ein Strohmann ist eine schwache Version der Ansicht des anderen, die sich leicht umstossen lässt. Ein Steelman ist das Gegenteil: Du formulierst seinen Standpunkt so gut, dass er sagt: «Ja, genau so.» Erst dann antwortest du. Du kannst weiterhin anderer Meinung sein, weisst aber jetzt wirklich, wogegen.",
+   "e": "Statt «du willst nur lange aufbleiben» versuch: «Du fühlst dich alt genug, selbst zu entscheiden, wann du ins Bett gehst, oder?»",
+   "d": "Sag im nächsten Streit «Du sagst also … habe ich das richtig verstanden?», bevor du antwortest.",
+   "g": "Daniel Dennett, «Intuition Pumps and Other Tools for Thinking»"
+  }
+ },
+ {
+  "hu": {
+   "t": "Elég",
+   "h": "Talán a leggazdagabb gondolat az, ha tudod, mikor van elég.",
+   "i": "Kurt Vonnegut egyszer verset írt Joseph Heller íróról egy milliárdos partiján. Heller azt mondja, van valamije, ami a házigazdának soha nem lesz. A vers az elég gondolatával zárul. A hedonikus alkalmazkodás (8. nap) azt mutatja, hogy a több ritkán tesz hosszan boldoggá, és tudni, mikor kell megállni, a gazdagság csendes formája lehet.",
+   "e": "Karácsony reggelén a tizedik ajándék ritkán ad több örömet, mint a második. Az asztalnál ülő emberek igen.",
+   "d": "Ma este nevezz meg egy dolgot, ami már most elég neked.",
+   "g": "Kurt Vonnegut: „Joe Heller” című verse"
+  },
+  "en": {
+   "t": "Enough",
+   "h": "The richest idea of all may be knowing when you have enough.",
+   "i": "Kurt Vonnegut once wrote a poem about the author Joseph Heller at a party given by a billionaire. Heller says he has something the host never will. The poem ends on the idea of enough. Hedonic adaptation (day 8) tells us more rarely makes us happier for long, and knowing when to stop can be a quiet kind of wealth.",
+   "e": "On Christmas morning, the tenth gift rarely gives more joy than the second. The people around the table do.",
+   "d": "Tonight, name one thing you already have that is enough.",
+   "g": "Kurt Vonnegut, the poem ‘Joe Heller’"
+  },
+  "de": {
+   "t": "Genug",
+   "h": "Die vielleicht reichste Idee ist zu wissen, wann man genug hat.",
+   "i": "Kurt Vonnegut schrieb einmal ein Gedicht über den Autor Joseph Heller auf der Party eines Milliardärs. Heller sagt, er habe etwas, das der Gastgeber nie haben werde. Das Gedicht endet mit dem Gedanken des Genug. Die hedonistische Anpassung (Tag 8) zeigt, dass mehr selten lange glücklich macht, und zu wissen, wann man aufhört, kann eine stille Form von Reichtum sein.",
+   "e": "Am Weihnachtsmorgen bringt das zehnte Geschenk selten mehr Freude als das zweite. Die Menschen am Tisch schon.",
+   "d": "Nenne heute Abend eine Sache, die du schon hast und die genug ist.",
+   "g": "Kurt Vonnegut, das Gedicht «Joe Heller»"
+  }
+ }
+]
