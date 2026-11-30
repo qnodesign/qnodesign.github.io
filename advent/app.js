@@ -3,9 +3,9 @@
   var YEAR = 2026;
   var LANGS = ['hu', 'en', 'de'];
   var UI = {
-    hu: { title: 'Advent 2026', sub: 'Egy ötlet minden napra', soon: 'Nemsokára…', greet: 'Boldog Adventet', strip: 'A nap ötlete', ex: 'Példa', tryit: 'Próbáld ki ma', deeper: 'Mélyebben', prev: '‹ Előző', next: 'Következő ›', locale: 'hu-HU', closing: '…és ez az egész egy ajándék: 24 ötlet, hogy máshogy nézz a világra.' },
-    en: { title: 'Advent 2026', sub: 'One idea for every day', soon: 'Coming soon…', greet: 'Happy Advent', strip: 'Idea of the day', ex: 'Example', tryit: 'Try it today', deeper: 'Go deeper', prev: '‹ Previous', next: 'Next ›', locale: 'en-GB', closing: '…24 ideas to see the world a little differently.' },
-    de: { title: 'Advent 2026', sub: 'Jeden Tag eine Idee', soon: 'Bald…', greet: 'Frohen Advent', strip: 'Idee des Tages', ex: 'Beispiel', tryit: 'Probier es heute', deeper: 'Tiefer einsteigen', prev: '‹ Zurück', next: 'Weiter ›', locale: 'de-CH', closing: '…24 Ideen, um die Welt ein bisschen anders zu sehen.' }
+    hu: { title: 'Advent 2026', sub: 'Egy ötlet minden napra', soon: 'Nemsokára…', greet: 'Boldog Adventet', strip: 'A nap ötlete', ex: 'Példa', tryit: 'Próbáld ki ma', deeper: 'Mélyebben', prev: '‹ Előző', next: 'Következő ›', locale: 'hu-HU', add: 'Telepítsd az Advent appot', laterIos: 'Később is telepítheted: Safariban koppints a Megosztás ikonra (⬆️), majd válaszd a „Hozzáadás a főképernyőhöz” lehetőséget.', laterAnd: 'Később is telepítheted: Chrome-ban koppints a menüre (⋮), majd válaszd az „Alkalmazás telepítése” vagy a „Hozzáadás a kezdőképernyőhöz” lehetőséget.', note: 'Ez egy neked készült, egyedi app – ártalmatlan, és csak az adventi időszakban (dec. 1–24.) használható. 🎁 Egy kis ajándék tőlem neked. Jó szórakozást! 🎄✨⭐', skip: 'Folytatás a böngészőben', ios: 'Koppints a Megosztás ikonra, majd válaszd: „Hozzáadás a főképernyőhöz”.', other: 'Nyisd meg a böngésző menüjét, és válaszd: „Hozzáadás a kezdőképernyőhöz”.', closing: '…és ez az egész egy ajándék: 24 ötlet, hogy máshogy nézz a világra.' },
+    en: { title: 'Advent 2026', sub: 'One idea for every day', soon: 'Coming soon…', greet: 'Happy Advent', strip: 'Idea of the day', ex: 'Example', tryit: 'Try it today', deeper: 'Go deeper', prev: '‹ Previous', next: 'Next ›', locale: 'en-GB', add: 'Install the Advent app', laterIos: 'You can install it later too: in Safari tap the Share icon (⬆️), then choose “Add to Home Screen”.', laterAnd: 'You can install it later too: in Chrome tap the menu (⋮), then choose “Install app” or “Add to Home screen”.', note: 'This is a custom app made just for you – harmless, and only usable during Advent (Dec 1–24). 🎁 A small present from me to you. Enjoy! 🎄✨⭐', skip: 'Continue in browser', ios: 'Tap the Share icon, then choose “Add to Home Screen”.', other: 'Open your browser menu and choose “Add to Home screen”.', closing: '…24 ideas to see the world a little differently.' },
+    de: { title: 'Advent 2026', sub: 'Jeden Tag eine Idee', soon: 'Bald…', greet: 'Frohen Advent', strip: 'Idee des Tages', ex: 'Beispiel', tryit: 'Probier es heute', deeper: 'Tiefer einsteigen', prev: '‹ Zurück', next: 'Weiter ›', locale: 'de-CH', add: 'Advent-App installieren', laterIos: 'Du kannst sie auch später installieren: In Safari auf das Teilen-Symbol (⬆️) tippen und «Zum Home-Bildschirm» wählen.', laterAnd: 'Du kannst sie auch später installieren: In Chrome auf das Menü (⋮) tippen und «App installieren» oder «Zum Startbildschirm hinzufügen» wählen.', note: 'Das ist eine eigens für dich gemachte App – harmlos und nur während der Adventszeit (1.–24. Dez.) nutzbar. 🎁 Ein kleines Geschenk von mir an dich. Viel Freude! 🎄✨⭐', skip: 'Im Browser weiter', ios: 'Tippe auf das Teilen-Symbol und wähle «Zum Home-Bildschirm».', other: 'Öffne das Browsermenü und wähle «Zum Startbildschirm hinzufügen».', closing: '…24 Ideen, um die Welt ein bisschen anders zu sehen.' }
   };
 
   var root = document.getElementById('root');
@@ -32,6 +32,43 @@
     if (d.getFullYear() > YEAR) return 24;
     if (d.getFullYear() < YEAR || d.getMonth() < 11) return 0;
     return Math.min(d.getDate(), 24);
+  }
+
+
+  // ---- Landing screen / install prompt ----
+  var deferredPrompt = null;
+  var hint = '';
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferredPrompt = e; });
+  window.addEventListener('appinstalled', function () { safeSet('advent-landing', 'done'); deferredPrompt = null; location.hash = '#/'; render(); });
+  function isStandalone() {
+    return (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+  }
+  function isIOS() { return /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); }
+  function showLanding() {
+    if (isStandalone()) return false;
+    if (/[?&]landing\b/.test(location.search)) return true;
+    return safeGet('advent-landing') !== 'done';
+  }
+  function landing() {
+    var ui = UI[lang];
+    root.innerHTML = '<div class="advent landing"><div class="top hf"><h1>' + ui.title + '</h1><div>' + esc(ui.sub) + '</div>' + langBar() + '</div>' +
+      '<div class="main land"><button class="appicon" id="install" aria-label="' + esc(ui.add) + '"><img src="logo512.png" alt="" width="144" height="144"></button>' +
+      '<button class="cta" id="install2">' + esc(ui.add) + '</button>' +
+      '<p class="note">' + esc(ui.note) + '</p><p class="hint" id="hint">' + esc(hint) + '</p>' +
+      '<button class="skip" id="skip">' + esc(ui.skip) + '</button>' +
+      '<p class="later">' + esc(isIOS() ? ui.laterIos : ui.laterAnd) + '</p></div>' +
+      '<div class="bottom hf"><h3>' + ui.greet + '</h3></div></div>';
+    document.title = ui.title;
+  }
+  function doInstall() {
+    var ui = UI[lang];
+    if (deferredPrompt) {
+      deferredPrompt.prompt();
+      deferredPrompt.userChoice.then(function (r) { deferredPrompt = null; if (r && r.outcome === 'accepted') safeSet('advent-landing', 'done'); });
+      return;
+    }
+    hint = isIOS() ? ui.ios : ui.other;
+    var h = document.getElementById('hint'); if (h) h.textContent = hint;
   }
 
   function langBar() {
@@ -79,17 +116,21 @@
   function render() {
     document.documentElement.lang = lang;
     var m = location.hash.match(/^#\/(\d+)/);
-    if (m) card(parseInt(m[1], 10)); else home();
+    if (m) card(parseInt(m[1], 10)); else if (showLanding()) landing(); else home();
   }
 
   root.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('button');
     if (!b) return;
     if (b.dataset.lang) { lang = b.dataset.lang; safeSet('advent-lang', lang); render(); }
+    else if (b.id === 'install' || b.id === 'install2') doInstall();
+    else if (b.id === 'skip') { safeSet('advent-landing', 'done'); render(); }
     else if (b.id === 'pv') { preview = !preview; safeSet('advent-preview', preview ? '1' : '0'); render(); }
   });
   window.addEventListener('hashchange', render);
-  window.addEventListener('resize', function () { if (!location.hash.match(/^#\/\d/)) home(); });
+  window.addEventListener('resize', function () { if (!location.hash.match(/^#\/\d/) && !showLanding()) home(); });
+
+  if ('serviceWorker' in navigator) { try { navigator.serviceWorker.register('sw.js'); } catch (e) {} }
 
   fetch('ideas.json').then(function (r) { return r.json(); }).then(function (j) { ideas = j; render(); })
     .catch(function () { root.textContent = 'Could not load ideas.json'; });

@@ -3,7 +3,9 @@
 html,body{margin:0;padding:0;background:#fff;-webkit-text-size-adjust:100%}
 body{font-family:Georgia,'Times New Roman',serif;color:#222;display:flex;justify-content:center}
 #root{width:100%;max-width:600px;min-height:100vh;background:var(--content)}
-.advent{width:100%;background:url('bg.png');background-size:100%}
+.advent{width:100%;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:url('bg.png');background-size:100%}
+.advent>.main,.advent>.content{flex:1 0 auto}
+.advent>.bottom{margin-top:auto;flex-shrink:0}
 .hf{display:flex;align-items:center;justify-content:center;flex-direction:column;text-shadow:1px 1px 2px #fff,0 0 1em #fff,0 0 .2em #fff}
 .top{position:relative;min-height:120px;background:var(--bg) url('bgbottom.png') bottom right/cover no-repeat;padding:4px 0}
 .top h1,.top h2{padding:0 50px;text-align:center;margin:8px 0}
@@ -36,3 +38,12 @@ body{font-family:Georgia,'Times New Roman',serif;color:#222;display:flex;justify
 .nav{display:flex;justify-content:space-between;padding:0 30px 20px;background:var(--content);font-family:Arial,sans-serif}
 .nav a{color:var(--main);text-decoration:none;font-size:14px;padding:6px 0}
 .quote-mark{background:url('quote.png') top left no-repeat;padding:6px 10px 6px 46px;color:var(--dialog);min-height:40px}
+
+.land{display:flex;flex-direction:column;align-items:center;padding:36px 24px;min-height:360px}
+.appicon{background:none;border:0;padding:0;cursor:pointer;border-radius:32px;box-shadow:0 6px 18px rgba(0,0,0,.25);line-height:0}
+.appicon img{border-radius:32px;display:block}
+.cta{margin-top:28px;font:inherit;font-family:Arial,sans-serif;font-size:16px;padding:12px 26px;border-radius:26px;border:0;background:var(--main);color:#fff;cursor:pointer}
+.hint{min-height:3em;margin:16px 10px 0;text-align:center;color:var(--main);font-family:Arial,sans-serif;font-size:14px;line-height:1.4}
+.skip{margin-top:14px;font:inherit;font-family:Arial,sans-serif;font-size:15px;padding:10px 24px;border-radius:26px;border:2px solid var(--main);background:#fff;color:var(--main);cursor:pointer}
+.note{margin:18px 6px 0;text-align:center;font-size:17px;line-height:1.5;color:#333}
+.later{margin:18px 10px 0;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.5;color:#555}
