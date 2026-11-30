@@ -43,18 +43,14 @@
   function home() {
     var ui = UI[lang], n = openCount(), today = (new Date().getMonth() === 11 && new Date().getFullYear() === YEAR) ? new Date().getDate() : -1;
     var w = Math.min(window.innerWidth, 600), h = Math.round(w * 0.2);
-    var body;
-    if (n === 0) {
-      body = '<div class="empty">' + ui.soon + '</div>';
-    } else {
-      var order = [0,1,2,3, 2,3,0,1, 1,2,3,0, 3,0,1,2, 2,3,0,1, 0,1,2,3];
-      body = '<ol class="days" style="--h:' + h + 'px">' + ideas.map(function (_, i) {
-        var d = i + 1, bg = 'background-image:url(pics/' + order[i] + '.jpg)';
-        return '<li class="day">' + (d <= n
-          ? '<a href="#/' + d + '" style="' + bg + '"' + (d === today ? ' class="today"' : '') + '><b>' + d + '</b></a>'
-          : '<span style="' + bg + '"><b>' + d + '</b></span>') + '</li>';
-      }).join('') + '</ol>';
-    }
+    // Always show all 24 tiles; days not yet reached are locked (n === 0 before 1 Dec)
+    var order = [0,1,2,3, 2,3,0,1, 1,2,3,0, 3,0,1,2, 2,3,0,1, 0,1,2,3];
+    var body = '<ol class="days" style="--h:' + h + 'px">' + ideas.map(function (_, i) {
+      var d = i + 1, bg = 'background-image:url(pics/' + order[i] + '.jpg)';
+      return '<li class="day">' + (d <= n
+        ? '<a href="#/' + d + '" style="' + bg + '"' + (d === today ? ' class="today"' : '') + '><b>' + d + '</b></a>'
+        : '<span class="locked" style="' + bg + '" aria-disabled="true"><b>' + d + '</b></span>') + '</li>';
+    }).join('') + '</ol>';
     root.innerHTML = '<div class="advent"><div class="top hf"><h1>' + ui.title + '</h1><div>' + esc(ui.sub) + '</div>' + langBar() +
       '<button class="hidden-link" id="pv" aria-label=""></button></div><div class="main">' + body +
       '</div><div class="bottom hf"><h3>' + ui.greet + '</h3></div></div>';
