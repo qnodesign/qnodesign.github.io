@@ -56,7 +56,7 @@
       '<button class="cta" id="install2">' + esc(ui.add) + '</button>' +
       '<p class="note">' + esc(ui.note) + '</p><p class="hint" id="hint">' + esc(hint) + '</p>' +
       '<button class="skip" id="skip">' + esc(ui.skip) + '</button>' +
-      '<p class="later">' + esc(isIOS() ? ui.laterIos : ui.laterAnd) + '</p></div>' +
+      '<p class="later"' + (hint ? ' style="display:none"' : '') + '>' + esc(isIOS() ? ui.laterIos : ui.laterAnd) + '</p></div>' +
       '<div class="bottom hf"><h3>' + ui.greet + '</h3></div></div>';
     document.title = ui.title;
   }
@@ -69,6 +69,11 @@
     }
     hint = isIOS() ? ui.ios : ui.other;
     var h = document.getElementById('hint'); if (h) h.textContent = hint;
+    var later = document.querySelector('.later'); if (later) later.style.display = 'none';
+    if (isIOS() && !document.getElementById('arrow')) {
+      var a = document.createElement('div'); a.id = 'arrow'; a.className = 'arrow'; a.setAttribute('aria-hidden', 'true'); a.textContent = '\u25BC';
+      document.body.appendChild(a);
+    }
   }
 
   function langBar() {
@@ -114,6 +119,7 @@
   }
 
   function render() {
+    var ar = document.getElementById('arrow'); if (ar) ar.remove();
     document.documentElement.lang = lang;
     var m = location.hash.match(/^#\/(\d+)/);
     if (m) card(parseInt(m[1], 10)); else if (showLanding()) landing(); else home();

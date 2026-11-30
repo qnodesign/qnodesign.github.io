@@ -47,3 +47,5 @@ body{font-family:Georgia,'Times New Roman',serif;color:#222;display:flex;justify
 .skip{margin-top:14px;font:inherit;font-family:Arial,sans-serif;font-size:15px;padding:10px 24px;border-radius:26px;border:2px solid var(--main);background:#fff;color:var(--main);cursor:pointer}
 .note{margin:18px 6px 0;text-align:center;font-size:17px;line-height:1.5;color:#333}
 .later{margin:18px 10px 0;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.5;color:#555}
+@keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,12px)}}
+.arrow{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 74px);z-index:300;pointer-events:none;width:44px;height:44px;border-radius:50%;background:var(--main);color:#fff;font-size:20px;line-height:44px;text-align:center;box-shadow:0 3px 10px rgba(0,0,0,.35);animation:bob 1s ease-in-out infinite}
