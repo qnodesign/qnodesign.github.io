@@ -3,9 +3,9 @@
   var YEAR = 2026;
   var LANGS = ['hu', 'en', 'de'];
   var UI = {
-    hu: { title: 'Advent 2026', sub: 'Egy ötlet minden napra', soon: 'Nemsokára…', greet: 'Boldog Adventet', strip: 'A nap ötlete', ex: 'Példa', tryit: 'Próbáld ki ma', deeper: 'Mélyebben', prev: '‹ Előző', next: 'Következő ›', locale: 'hu-HU', add: 'Telepítsd az Advent appot', laterIos: 'Később is telepítheted: Safariban koppints a Megosztás ikonra (⬆️), majd válaszd a „Hozzáadás a főképernyőhöz” lehetőséget.', laterAnd: 'Később is telepítheted: Chrome-ban koppints a menüre (⋮), majd válaszd az „Alkalmazás telepítése” vagy a „Hozzáadás a kezdőképernyőhöz” lehetőséget.', note: 'Ez egy neked készült, egyedi app – ártalmatlan, és csak az adventi időszakban (dec. 1–24.) használható. 🎁 Egy kis ajándék tőlem neked. Jó szórakozást! 🎄✨⭐', skip: 'Folytatás a böngészőben', ios: 'Koppints a Megosztás ikonra, majd válaszd: „Hozzáadás a főképernyőhöz”.', other: 'Nyisd meg a böngésző menüjét, és válaszd: „Hozzáadás a kezdőképernyőhöz”.', closing: '…és ez az egész egy ajándék: 24 ötlet, hogy máshogy nézz a világra.' },
-    en: { title: 'Advent 2026', sub: 'One idea for every day', soon: 'Coming soon…', greet: 'Happy Advent', strip: 'Idea of the day', ex: 'Example', tryit: 'Try it today', deeper: 'Go deeper', prev: '‹ Previous', next: 'Next ›', locale: 'en-GB', add: 'Install the Advent app', laterIos: 'You can install it later too: in Safari tap the Share icon (⬆️), then choose “Add to Home Screen”.', laterAnd: 'You can install it later too: in Chrome tap the menu (⋮), then choose “Install app” or “Add to Home screen”.', note: 'This is a custom app made just for you – harmless, and only usable during Advent (Dec 1–24). 🎁 A small present from me to you. Enjoy! 🎄✨⭐', skip: 'Continue in browser', ios: 'Tap the Share icon, then choose “Add to Home Screen”.', other: 'Open your browser menu and choose “Add to Home screen”.', closing: '…24 ideas to see the world a little differently.' },
-    de: { title: 'Advent 2026', sub: 'Jeden Tag eine Idee', soon: 'Bald…', greet: 'Frohen Advent', strip: 'Idee des Tages', ex: 'Beispiel', tryit: 'Probier es heute', deeper: 'Tiefer einsteigen', prev: '‹ Zurück', next: 'Weiter ›', locale: 'de-CH', add: 'Advent-App installieren', laterIos: 'Du kannst sie auch später installieren: In Safari auf das Teilen-Symbol (⬆️) tippen und «Zum Home-Bildschirm» wählen.', laterAnd: 'Du kannst sie auch später installieren: In Chrome auf das Menü (⋮) tippen und «App installieren» oder «Zum Startbildschirm hinzufügen» wählen.', note: 'Das ist eine eigens für dich gemachte App – harmlos und nur während der Adventszeit (1.–24. Dez.) nutzbar. 🎁 Ein kleines Geschenk von mir an dich. Viel Freude! 🎄✨⭐', skip: 'Im Browser weiter', ios: 'Tippe auf das Teilen-Symbol und wähle «Zum Home-Bildschirm».', other: 'Öffne das Browsermenü und wähle «Zum Startbildschirm hinzufügen».', closing: '…24 Ideen, um die Welt ein bisschen anders zu sehen.' }
+    hu: { title: 'Advent 2026', sub: 'Egy gondolat minden napra', soon: 'Nemsokára…', greet: 'Boldog Adventet', strip: 'A nap gondolata', ex: 'Példa', ex2: 'Még egy példa: egy kis történet', rel: 'Kapcsolódó könyv:', tryit: 'Próbáld ki ma', deeper: 'Bővebben a témáról', prev: '‹ Előző', next: 'Következő ›', locale: 'hu-HU', add: 'Telepítsd az Advent appot', laterIos: 'Később is telepítheted: Safariban koppints a Megosztás ikonra (⬆️), majd válaszd a „Hozzáadás a főképernyőhöz” lehetőséget.', laterAnd: 'Később is telepítheted: Chrome-ban koppints a menüre (⋮), majd válaszd az „Alkalmazás telepítése” vagy a „Hozzáadás a kezdőképernyőhöz” lehetőséget.', note: 'Ez egy neked készült, egyedi app – ártalmatlan, és csak az adventi időszakban (dec. 1–24.) használható. 🎁 Egy kis ajándék tőlem neked. Jó szórakozást! 🎄✨⭐', skip: 'Folytatás a böngészőben', ios: 'Koppints a Megosztás ikonra, majd válaszd: „Hozzáadás a főképernyőhöz”.', other: 'Nyisd meg a böngésző menüjét, és válaszd: „Hozzáadás a kezdőképernyőhöz”.', closing: '…és ez az egész egy ajándék: 24 ötlet, hogy máshogy nézz a világra.' },
+    en: { title: 'Advent 2026', sub: 'One idea for every day', soon: 'Coming soon…', greet: 'Happy Advent', strip: 'Idea of the day', ex: 'Example', ex2: 'Another example: a small story', rel: 'Related book:', tryit: 'Try it today', deeper: 'Learn more about the topic', prev: '‹ Previous', next: 'Next ›', locale: 'en-GB', add: 'Install the Advent app', laterIos: 'You can install it later too: in Safari tap the Share icon (⬆️), then choose “Add to Home Screen”.', laterAnd: 'You can install it later too: in Chrome tap the menu (⋮), then choose “Install app” or “Add to Home screen”.', note: 'This is a custom app made just for you – harmless, and only usable during Advent (Dec 1–24). 🎁 A small present from me to you. Enjoy! 🎄✨⭐', skip: 'Continue in browser', ios: 'Tap the Share icon, then choose “Add to Home Screen”.', other: 'Open your browser menu and choose “Add to Home screen”.', closing: '…24 ideas to see the world a little differently.' },
+    de: { title: 'Advent 2026', sub: 'Jeden Tag eine Idee', soon: 'Bald…', greet: 'Frohen Advent', strip: 'Idee des Tages', ex: 'Beispiel', ex2: 'Noch ein Beispiel: eine kleine Geschichte', rel: 'Passendes Buch:', tryit: 'Probier es heute', deeper: 'Mehr zum Thema', prev: '‹ Zurück', next: 'Weiter ›', locale: 'de-CH', add: 'Advent-App installieren', laterIos: 'Du kannst sie auch später installieren: In Safari auf das Teilen-Symbol (⬆️) tippen und «Zum Home-Bildschirm» wählen.', laterAnd: 'Du kannst sie auch später installieren: In Chrome auf das Menü (⋮) tippen und «App installieren» oder «Zum Startbildschirm hinzufügen» wählen.', note: 'Das ist eine eigens für dich gemachte App – harmlos und nur während der Adventszeit (1.–24. Dez.) nutzbar. 🎁 Ein kleines Geschenk von mir an dich. Viel Freude! 🎄✨⭐', skip: 'Im Browser weiter', ios: 'Tippe auf das Teilen-Symbol und wähle «Zum Home-Bildschirm».', other: 'Öffne das Browsermenü und wähle «Zum Startbildschirm hinzufügen».', closing: '…24 Ideen, um die Welt ein bisschen anders zu sehen.' }
   };
 
   var root = document.getElementById('root');
@@ -77,9 +77,27 @@
   }
 
   function langBar() {
-    return '<div class="langs">' + LANGS.map(function (l) {
-      return '<button data-lang="' + l + '" aria-pressed="' + (l === lang) + '">' + l.toUpperCase() + '</button>';
-    }).join('') + '</div>';
+    var names = { hu: 'Magyar', en: 'English', de: 'Deutsch' };
+    return '<div class="langdd"><button class="cur" id="ddt" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">' + lang.toUpperCase() + '</button><ul role="listbox">' +
+      LANGS.map(function (l) {
+        return '<li><button data-lang="' + l + '" role="option" aria-selected="' + (l === lang) + '">' + names[l] + '</button></li>';
+      }).join('') + '</ul></div>';
+  }
+
+  // "Learn more" line: link the book title, plus an optional related book
+  function refHtml(c, ui) {
+    var out, l = c.l, i = l ? c.g.indexOf(l.s) : -1;
+    if (l && i > -1) out = esc(c.g.slice(0, i)) + '<a href="' + esc(l.u) + '" target="_blank" rel="noopener noreferrer">' + esc(l.s) + '</a>' + esc(c.g.slice(i + l.s.length));
+    else out = esc(c.g);
+    if (c.b) out += '<span class="rel">' + esc(ui.rel) + ' <a href="' + esc(c.b.u) + '" target="_blank" rel="noopener noreferrer">' + esc(c.b.n) + '</a></span>';
+    if (c.src) {
+      var m = c.src, dsc = esc(m.d);
+      if (m.ds && m.d.indexOf(m.ds) > -1) { var k = m.d.indexOf(m.ds); dsc = esc(m.d.slice(0, k)) + '<a href="' + esc(m.du) + '" target="_blank" rel="noopener noreferrer">' + esc(m.ds) + '</a>' + esc(m.d.slice(k + m.ds.length)); }
+      out += '<span class="src"><a class="dl" href="' + esc(m.u) + '" target="_blank" rel="noopener noreferrer">' +
+        '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+        '<span>' + esc(m.t) + '</span></a><em>' + esc(m.k) + '</em><span class="srcd">' + dsc + '</span></span>';
+    }
+    return out;
   }
 
   function home() {
@@ -109,8 +127,9 @@
       '<div class="top hf"><p class="datum">' + esc(date) + '</p><h2>' + esc(c.t) + '</h2>' + langBar() + '</div>' +
       '<div class="content"><p class="hook">' + esc(c.h) + '</p><p>' + esc(c.i) + '</p>' +
       '<div class="label">' + ui.ex + '</div><p>' + esc(c.e) + '</p>' +
+      '<div class="label">' + ui.ex2 + '</div><p class="story">' + esc(c.e2) + '</p>' +
       '<div class="box"><div class="label">' + ui.tryit + '</div><p>' + esc(c.d) + '</p></div>' +
-      '<p class="deeper"><span class="label" style="display:block;margin:0 0 4px">' + ui.deeper + '</span>' + esc(c.g) + '</p></div>' +
+      '<p class="deeper"><span class="label" style="display:block;margin:0 0 4px">' + ui.deeper + '</span>' + refHtml(c, ui) + '</p></div>' +
       '<div class="nav"><span>' + (d > 1 ? '<a href="#/' + (d - 1) + '">' + ui.prev + '</a>' : '') + '</span><span>' +
       (d < n ? '<a href="#/' + (d + 1) + '">' + ui.next + '</a>' : '') + '</span></div>' +
       '<div class="bottom hf"><h3>' + (d === 24 ? esc(ui.closing) : ui.greet) + '</h3></div></div>';
@@ -129,10 +148,13 @@
     var b = e.target.closest && e.target.closest('button');
     if (!b) return;
     if (b.dataset.lang) { lang = b.dataset.lang; safeSet('advent-lang', lang); render(); }
+    else if (b.id === 'ddt') { var o = b.parentNode.classList.toggle('open'); b.setAttribute('aria-expanded', o ? 'true' : 'false'); }
     else if (b.id === 'install' || b.id === 'install2') doInstall();
     else if (b.id === 'skip') { safeSet('advent-landing', 'done'); render(); }
     else if (b.id === 'pv') { preview = !preview; safeSet('advent-preview', preview ? '1' : '0'); render(); }
   });
+  document.addEventListener('click', function (e) { var dd = document.querySelector('.langdd.open'); if (dd && !dd.contains(e.target)) dd.classList.remove('open'); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { var dd = document.querySelector('.langdd.open'); if (dd) dd.classList.remove('open'); } });
   window.addEventListener('hashchange', render);
   window.addEventListener('resize', function () { if (!location.hash.match(/^#\/\d/) && !showLanding()) home(); });
 
